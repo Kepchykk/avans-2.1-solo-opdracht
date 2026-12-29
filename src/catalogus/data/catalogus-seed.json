@@ -1,0 +1,1859 @@
+[
+  {
+    "titel": "Het dagboek van Anne Frank",
+    "auteur": "Anne Frank",
+    "beschrijving": "Dagboek van een Joods meisje dat tijdens de Tweede Wereldoorlog onderduikt in Amsterdam. Haar persoonlijke observaties geven een indringend beeld van angst, hoop, groei en het dagelijks leven onder vervolging.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "WOII",
+      "onderduik"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Blauw Water",
+    "auteur": "S. van der Vlugt",
+    "beschrijving": "Spannende thriller waarin een vrouw wordt geconfronteerd met stalking en bedreiging. Terwijl de spanning oploopt, moet zij alles op alles zetten om zichzelf en haar gezin te beschermen.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "spanning",
+      "stalking"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Boer vindt vrouw",
+    "auteur": "H. van der Werf",
+    "beschrijving": "Toegankelijk verhaal over liefde, relaties en de zoektocht naar een passende partner. Het plattelandsleven vormt het decor voor herkenbare menselijke ervaringen en keuzes.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "liefde",
+      "relaties"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Cadeau voor u!",
+    "auteur": "Harry Mulisch",
+    "beschrijving": "Bundel toegankelijke verhalen over verrassende ontmoetingen, kleine gebaren en menselijke verbondenheid. De verhalen laten zien hoe gewone gebeurtenissen een bijzondere betekenis kunnen krijgen.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "ontmoeting",
+      "verbondenheid"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De biecht",
+    "auteur": "Mickey Roorda",
+    "beschrijving": "Verhaal waarin verborgen geheimen en persoonlijke keuzes centraal staan. Een bekentenis zet gebeurtenissen in gang die grote gevolgen hebben voor betrokkenen.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "geheimen",
+      "schuld"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De familie Blues",
+    "auteur": "Yvonne Kroonenberg",
+    "beschrijving": "Humoristische en herkenbare verhalen over familieleden die met elkaar botsen, samenwerken en elkaar nodig hebben. Alledaagse situaties zorgen voor warmte en relativerende humor.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "familie",
+      "humor"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De favoriete plekken van...",
+    "auteur": "Floortje Dessing",
+    "beschrijving": "Bekende Nederlanders vertellen over locaties die voor hen een bijzondere betekenis hebben. Persoonlijke herinneringen, reizen en ervaringen komen daarbij samen.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "reizen",
+      "herinneringen"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De man van de bloemen",
+    "auteur": "Johan van Caeneghem",
+    "beschrijving": "Ontroerend verhaal over een onverwachte ontmoeting die mensen met elkaar verbindt. Thema’s als aandacht, hoop en menselijkheid spelen een belangrijke rol.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "ontmoeting",
+      "hoop"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "de ontmoeting",
+    "auteur": "Johan van Caeneghem",
+    "beschrijving": "Kort verhaal waarin twee mensen elkaar onder bijzondere omstandigheden ontmoeten. Hun gesprek leidt tot nieuwe inzichten en veranderde perspectieven.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "ontmoeting",
+      "inzicht"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De val",
+    "auteur": "Marga Minco",
+    "beschrijving": "Indringende novelle over de gevolgen van oorlog, verlies en herinnering. Het verleden blijft doorwerken in het leven van de personages.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "oorlog",
+      "verlies"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De voorlezer",
+    "auteur": "Bernhard Schlink",
+    "beschrijving": "Roman over een bijzondere relatie tussen een jongen en een oudere vrouw. Liefde, schuld en de verwerking van het Duitse oorlogsverleden staan centraal.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "schuld",
+      "oorlog"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De Wandelaar",
+    "auteur": "Adriaan van Dis",
+    "beschrijving": "Na een ingrijpende gebeurtenis kijkt een man opnieuw naar zijn leven. Zijn omzwervingen leiden tot reflectie op identiteit, vrijheid en verbondenheid.",
+    "type": "boek",
+    "niveau": "3F+",
+    "themas": [
+      "identiteit",
+      "zelfreflectie"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Een echte man",
+    "auteur": "Yvonne Kroonenberg",
+    "beschrijving": "Met humor onderzoekt dit boek verwachtingen rondom mannelijkheid, relaties en ouder worden. De personages zoeken naar geluk en authenticiteit.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "identiteit",
+      "relaties"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Een goede truc",
+    "auteur": "Marjan Berk",
+    "beschrijving": "Licht en toegankelijk verhaal waarin slim handelen en creativiteit helpen om problemen op te lossen. Optimisme en doorzettingsvermogen staan centraal.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "creativiteit",
+      "doorzetten"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Floortje Dessing reisverhalen",
+    "auteur": "Floortje Dessing",
+    "beschrijving": "Verzameling reisverhalen waarin bijzondere bestemmingen, culturen en ontmoetingen centraal staan. De verhalen bieden inspiratie en een blik op de wereld.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "reizen",
+      "cultuur"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Gormah Dade",
+    "auteur": "Gormah Dade",
+    "beschrijving": "Persoonlijk levensverhaal over veerkracht, doorzetten en het overwinnen van moeilijke omstandigheden. Een inspirerende zoektocht naar een betere toekomst.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "veerkracht",
+      "doorzetten"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Haar leven",
+    "auteur": "Anne Frank",
+    "beschrijving": "Toegankelijke uitgave over het leven van Anne Frank. Het boek beschrijft haar achtergrond, onderduikperiode en blijvende betekenis voor latere generaties.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "biografie",
+      "oorlog"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Het diner",
+    "auteur": "Herman Koch",
+    "beschrijving": "Tijdens een ogenschijnlijk normaal diner komen pijnlijke familiegeheimen aan het licht. Morele dilemma’s en verantwoordelijkheid spelen een centrale rol.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "familie",
+      "moraal"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Het Rosieproject",
+    "auteur": "Graeme Simsion",
+    "beschrijving": "Een sociaal onhandige hoogleraar ontwikkelt een wetenschappelijk plan om een partner te vinden. Zijn leven verandert door onverwachte liefde.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "liefde",
+      "humor"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Het verhaal van een vechter",
+    "auteur": "Gormah Dade",
+    "beschrijving": "Waargebeurd verhaal over iemand die ondanks tegenslagen blijft vechten voor een betere toekomst. Hoop en doorzettingsvermogen vormen de rode draad.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "doorzetten",
+      "hoop"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Ik omhels je met 1000 armen",
+    "auteur": "Ronald Giphart",
+    "beschrijving": "Na het overlijden van zijn moeder probeert een jonge man zijn verlies te verwerken. Herinneringen, verdriet en liefde lopen door elkaar heen.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "rouw",
+      "familie"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "In één klap",
+    "auteur": "Abbas Khider",
+    "beschrijving": "Verhaal over migratie, verlies en het opnieuw opbouwen van een bestaan. Het laat zien hoe ingrijpende gebeurtenissen een leven kunnen veranderen.",
+    "type": "boek",
+    "niveau": "2F-3F",
+    "themas": [
+      "migratie",
+      "verlies"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Joe Speedboot",
+    "auteur": "Tommy Wieringa",
+    "beschrijving": "Vriendschap, ambitie en inventiviteit staan centraal in dit coming-of-ageverhaal. Een groep jongeren zoekt zijn weg in een landelijke omgeving.",
+    "type": "boek",
+    "niveau": "3F+",
+    "themas": [
+      "vriendschap",
+      "opgroeien"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Joe Speedboot (makkelijk)",
+    "auteur": "Tommy Wieringa",
+    "beschrijving": "Vereenvoudigde versie van de bekende roman over vriendschap, avontuur en zelfontdekking. Geschikt voor lezers die extra toegankelijk leesmateriaal zoeken.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "vriendschap",
+      "opgroeien"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Komt een vrouw bij de dokter",
+    "auteur": "Kluun",
+    "beschrijving": "Aangrijpende roman over liefde, ontrouw en ziekte. De relatie van een echtpaar wordt zwaar op de proef gesteld.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "liefde",
+      "ziekte"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Mevrouw mijn moeder",
+    "auteur": "Yvonne Keuls",
+    "beschrijving": "Persoonlijke en vaak humoristische herinneringen aan een eigenzinnige moeder. Familiebanden en generatieverschillen staan centraal.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "familie",
+      "humor"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Mijn favoriete recept",
+    "auteur": "bekende Nederlanders",
+    "beschrijving": "Bekende Nederlanders delen favoriete recepten, herinneringen en persoonlijke verhalen. Eten vormt de aanleiding voor herkenbare levensverhalen.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "eten",
+      "herinneringen"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Moeder mijn vrouw",
+    "auteur": "Yvonne Keuls",
+    "beschrijving": "Verhalen over familie, zorg en verbondenheid. De auteur beschrijft relaties tussen ouders, kinderen en partners met veel herkenning.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "familie",
+      "zorg"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Moeder worden, moeder zijn",
+    "auteur": "Daphne Deckers",
+    "beschrijving": "Persoonlijke verhalen en reflecties over zwangerschap, opvoeding en moederschap. De uitdagingen en mooie momenten komen uitgebreid aan bod.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "moederschap",
+      "opvoeding"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Naar de haaien",
+    "auteur": "Rob Kamphues",
+    "beschrijving": "Humoristische en vlot geschreven verhalen over bijzondere ervaringen, mediaoptredens en onverwachte gebeurtenissen uit het leven van de auteur.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "humor",
+      "ervaringen"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Sherlock Holmes wereldverhalen",
+    "auteur": "Arthur Conan Doyle",
+    "beschrijving": "Bundel klassieke detectiveverhalen waarin Sherlock Holmes ingewikkelde mysteries oplost met scherpzinnige observaties, logica en oog voor detail. De verhalen bieden spanning en een inkijkje in het Victoriaanse Engeland.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "mysterie",
+      "detective"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Sonny Boy (makkelijk)",
+    "auteur": "Annejet vd Zijl",
+    "beschrijving": "Vereenvoudigde versie van het waargebeurde verhaal over een verboden liefde in oorlogstijd. Moed, doorzettingsvermogen en menselijkheid staan centraal in deze toegankelijke bewerking.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "oorlog",
+      "liefde"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Sonny Boy",
+    "auteur": "Annejet vd Zijl",
+    "beschrijving": "Waargebeurde roman over de liefde tussen Rika en Waldemar. Hun relatie wordt zwaar beproefd door maatschappelijke vooroordelen en de Tweede Wereldoorlog.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "oorlog",
+      "liefde"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Terug naar school",
+    "auteur": "Harm van Zutphen",
+    "beschrijving": "Toegankelijk verhaal over volwassenen die opnieuw onderwijs volgen. Het boek laat zien hoe leren kansen biedt voor persoonlijke groei en een nieuwe toekomst.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "onderwijs",
+      "ontwikkeling"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Twee Vrouwen",
+    "auteur": "H. Mulisch",
+    "beschrijving": "Psychologische roman over liefde, verlangen en verlies. Complexe relaties en emotionele afhankelijkheid zetten de levens van de hoofdpersonen onder druk.",
+    "type": "boek",
+    "niveau": "3F+",
+    "themas": [
+      "liefde",
+      "verlies"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Vrienden voor het leven",
+    "auteur": "P Pozzo di Borgo",
+    "beschrijving": "Waargebeurd verhaal over een bijzondere vriendschap tussen twee mannen uit totaal verschillende werelden. Hun band verandert hun kijk op het leven.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "vriendschap",
+      "veerkracht"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Zomerhuis met zwembad",
+    "auteur": "Herman Koch",
+    "beschrijving": "Een huisarts raakt betrokken bij een tragedie binnen een welgestelde vriendenkring. Schuld, macht en morele verantwoordelijkheid spelen een belangrijke rol.",
+    "type": "boek",
+    "niveau": "3F+",
+    "themas": [
+      "moraal",
+      "schuld"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Libello voor mannen",
+    "auteur": "Onbekend",
+    "beschrijving": "Toegankelijk tijdschrift voor laaggeletterde lezers met artikelen over gezondheid, relaties, werk en dagelijkse onderwerpen.",
+    "type": "tijdschrift",
+    "niveau": "onbekend",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Libello voor vrouwen",
+    "auteur": "Onbekend",
+    "beschrijving": "Toegankelijk tijdschrift voor laaggeletterde lezers met artikelen over gezondheid, gezin, vrije tijd en maatschappelijke onderwerpen.",
+    "type": "tijdschrift",
+    "niveau": "onbekend",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "De Startkrant",
+    "auteur": "Onbekend",
+    "beschrijving": "Eenvoudig geschreven krant met actueel nieuws en achtergrondinformatie, speciaal ontwikkeld voor beginnende en minder ervaren lezers.",
+    "type": "krant (papier)",
+    "niveau": "onbekend",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "De Startweekkrant",
+    "auteur": "Onbekend",
+    "beschrijving": "Wekelijkse digitale krant met begrijpelijke artikelen over actualiteit, samenleving en praktische onderwerpen voor volwassenen.",
+    "type": "digitale krant",
+    "niveau": "onbekend",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Ik zal je vinden",
+    "auteur": "Monica Hesse",
+    "beschrijving": "Historische jeugdroman over moed, familie en overleven tijdens de Tweede Wereldoorlog. Geheimen uit het verleden bepalen de keuzes van de hoofdpersonen.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "oorlog",
+      "familie"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De aankomst",
+    "auteur": "Bas Steman",
+    "beschrijving": "Verhaal over een nieuw begin, afscheid en het zoeken naar een plek in een onbekende omgeving. Doorzettingsvermogen en hoop staan centraal.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "migratie",
+      "hoop"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Ode aan de verwondering",
+    "auteur": "Caroline Pauwels",
+    "beschrijving": "Filosofische beschouwingen over nieuwsgierigheid, verwondering en een betekenisvol leven. Het boek nodigt uit om anders naar de wereld te kijken.",
+    "type": "boek",
+    "niveau": "3F+",
+    "themas": [
+      "filosofie",
+      "zingeving"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Hotel rozenstok",
+    "auteur": "Christophe Vekeman",
+    "beschrijving": "Roman waarin uiteenlopende levens elkaar kruisen op een bijzondere locatie. Verlangen, persoonlijke keuzes en menselijke relaties vormen de rode draad.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "relaties",
+      "ontwikkeling"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De jongen in de gestreepte pyjama",
+    "auteur": "John Boyne",
+    "beschrijving": "Ontroerend verhaal over de vriendschap tussen twee jongens aan weerszijden van een concentratiekamp tijdens de Tweede Wereldoorlog.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "oorlog",
+      "vriendschap"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De Macht (Nederlandse vertaling)",
+    "auteur": "Noami Alderman",
+    "beschrijving": "Dystopische roman waarin vrouwen plotseling een nieuwe fysieke macht ontwikkelen. Het verhaal onderzoekt macht, ongelijkheid en maatschappelijke veranderingen.",
+    "type": "boek",
+    "niveau": "3F+",
+    "themas": [
+      "macht",
+      "gender"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Fake Skating",
+    "auteur": "Lynn Painter",
+    "beschrijving": "Romantisch verhaal waarin een schijnrelatie onverwacht echte gevoelens oproept. Liefde, sport en zelfontdekking komen op toegankelijke wijze samen.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "liefde",
+      "sport"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De vijf die blijven",
+    "auteur": "Holly Jackson",
+    "beschrijving": "Spannende thriller vol geheimen, vriendschap en onverwachte wendingen. Een schokkende gebeurtenis brengt verborgen waarheden aan het licht.",
+    "type": "boek - thriller",
+    "niveau": "3F",
+    "themas": [
+      "thriller",
+      "geheimen"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Pizzamaffia slaat door",
+    "auteur": "Khalid Boudou",
+    "beschrijving": "Humoristisch en spannend verhaal over jongeren die in de problemen raken door criminaliteit. Loyaliteit, keuzes en verantwoordelijkheid staan centraal.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "criminaliteit",
+      "jongeren"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Honderd: wat het leven je leert",
+    "auteur": "Heike Faller",
+    "beschrijving": "Bijzondere illustraties en korte teksten brengen levenslessen samen. Het boek nodigt uit tot nadenken over ouder worden en levenswijsheid.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "levenslessen",
+      "zingeving"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Moordgids voor lieve meisjes",
+    "auteur": "Holly Jackson",
+    "beschrijving": "Een scholier onderzoekt een oude moordzaak en ontdekt dat niet alles is zoals het lijkt. Spannende youngadultthriller met veel verrassingen.",
+    "type": "boek - thriller",
+    "niveau": "3F",
+    "themas": [
+      "thriller",
+      "onderzoek"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Blauwe plekken",
+    "auteur": "Anke de Vries",
+    "beschrijving": "Indringend verhaal over huiselijk geweld en de gevolgen daarvan voor een jong meisje. Moed en veerkracht spelen een belangrijke rol.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "huiselijk geweld",
+      "veerkracht"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Dode meisjes praten niet",
+    "auteur": "Sandra J. Paul",
+    "beschrijving": "Thriller waarin een ogenschijnlijk afgesloten zaak nieuwe vragen oproept. Geheimen uit het verleden zorgen voor toenemende spanning.",
+    "type": "boek - thriller",
+    "niveau": "2F",
+    "themas": [
+      "thriller",
+      "mysterie"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Vals nest",
+    "auteur": "Beatrijs Peeters",
+    "beschrijving": "Jeugdroman over familiebanden, identiteit en de zoektocht naar je eigen plek. Geheimen uit het verleden beïnvloeden het heden.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "identiteit",
+      "familie"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Voor altijd jong (mijn leven met kanker)",
+    "auteur": "Jade Kops",
+    "beschrijving": "Persoonlijk en aangrijpend verhaal over leven met kanker. De auteur deelt openhartig ervaringen, uitdagingen en momenten van hoop.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "ziekte",
+      "veerkracht"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Vals",
+    "auteur": "Mel Wallis de Vries",
+    "beschrijving": "Spannende thriller waarin vertrouwen, bedrog en geheimen centraal staan. Een onschuldige situatie loopt uit op gevaarlijke gebeurtenissen.",
+    "type": "boek - thriller",
+    "niveau": "2F",
+    "themas": [
+      "thriller",
+      "bedrog"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De macht",
+    "auteur": "Naomi Alderman",
+    "beschrijving": "Dystopische roman waarin traditionele machtsverhoudingen verschuiven. Het verhaal onderzoekt de invloed van macht op individuen en samenlevingen.",
+    "type": "boek",
+    "niveau": "3F+",
+    "themas": [
+      "macht",
+      "samenleving"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Six more months of June",
+    "auteur": "Daisy Garrison",
+    "beschrijving": "Romantisch verhaal over liefde, timing en persoonlijke groei. Twee jongeren proberen hun gevoelens en toekomstplannen met elkaar te verenigen.",
+    "type": "boek - roman",
+    "niveau": "2F",
+    "themas": [
+      "liefde",
+      "groei"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Op zoek naar mijn pad",
+    "auteur": "Malala Yousafzai",
+    "beschrijving": "Inspirerend verhaal over identiteit, ambitie en doorzettingsvermogen. De auteur beschrijft haar persoonlijke zoektocht naar betekenis en verandering.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "identiteit",
+      "ontwikkeling"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Lord of the flies",
+    "auteur": "Aimée de Jongh",
+    "beschrijving": "Graphic novelbewerking van het beroemde verhaal over een groep gestrande jongens. Macht, groepsdruk en beschaving worden op de proef gesteld.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [
+      "macht",
+      "groepsdruk"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Nog net niet dood",
+    "auteur": "Holly Jackson",
+    "beschrijving": "Spannende thriller waarin een jonge onderzoeker een mysterieuze zaak probeert op te lossen. De waarheid blijkt gevaarlijk dichtbij.",
+    "type": "boek - thriller",
+    "niveau": "3F",
+    "themas": [
+      "thriller",
+      "mysterie"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Recht op geluk",
+    "auteur": "Leo Bormans",
+    "beschrijving": "Positief en inspirerend boek over geluk, veerkracht en welzijn. Het biedt inzichten en praktische ideeën voor een betekenisvol leven.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "geluk",
+      "welzijn"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De rechtsstaat moet je leren",
+    "auteur": "Geert Corstens",
+    "beschrijving": "Toegankelijk boek over democratie, rechtspraak en burgerschap. Het laat zien waarom kennis van de rechtsstaat belangrijk is voor iedereen.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [
+      "recht",
+      "burgerschap"
+    ],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Rosa Parks",
+    "auteur": "Marta Antelo",
+    "beschrijving": "Toegankelijke biografie over Rosa Parks, wier weigering om haar zitplaats af te staan uitgroeide tot een belangrijk moment in de strijd tegen racisme en gelijke rechten.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Moordonderzoek",
+    "auteur": "Malcolm Rose",
+    "beschrijving": "Interactieve detective waarin de lezer aanwijzingen onderzoekt, verdachten analyseert en stap voor stap een complexe misdaad probeert op te lossen.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Zonder spijt",
+    "auteur": "Pieter Aspe",
+    "beschrijving": "Spannende detectiveroman waarin een onderzoek steeds meer verborgen motieven en geheimen blootlegt. De zoektocht naar de waarheid staat centraal.",
+    "type": "boek - roman",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Het geluid van de stilte",
+    "auteur": "Inez Weski",
+    "beschrijving": "Persoonlijk relaas over rechtspraak, media-aandacht en maatschappelijke discussies. Reflecties op keuzes, verantwoordelijkheid en publieke beeldvorming lopen door het verhaal.",
+    "type": "boek",
+    "niveau": "3F+",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De zaak Ridouan T.",
+    "auteur": "Hans Werdmolder",
+    "beschrijving": "Non-fictieboek over georganiseerde criminaliteit in Nederland. Het beschrijft achtergronden, ontwikkelingen en de impact van een geruchtmakende strafzaak.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Het Proces",
+    "auteur": "Franz Kafka",
+    "beschrijving": "Klassieke roman waarin een man zonder duidelijke reden wordt vervolgd. Machteloosheid, bureaucratie en vervreemding vormen de kern van het verhaal.",
+    "type": "boek",
+    "niveau": "3F+",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De zweetvoetenman",
+    "auteur": "Annet Huizing",
+    "beschrijving": "Toegankelijk en informatief boek dat jongeren laat kennismaken met rechtspraak, wetten en juridische dilemma’s aan de hand van herkenbare voorbeelden.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Goed Verzekerd",
+    "auteur": "Jan Klinchenberg",
+    "beschrijving": "Praktisch verhaal over financiële keuzes, risico’s en verantwoordelijkheid. Toegankelijke voorbeelden maken complexe onderwerpen begrijpelijk.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De strafzaak tegen Willem Holleeder",
+    "auteur": "Frank Wieland",
+    "beschrijving": "Reconstructie van een van de bekendste Nederlandse strafzaken. Het boek belicht onderzoek, bewijsvoering en de werking van het rechtssysteem.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Wie zit in de gevangenis? En andere bijzondere weetjes over misdaad en straf.",
+    "auteur": "Charlotte Colman en Stefanie Van Hertem",
+    "beschrijving": "Informatief boek vol verrassende feiten over criminaliteit, straffen en gevangenissen. Complexe onderwerpen worden helder en toegankelijk uitgelegd.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Het laatste woord",
+    "auteur": "Milouska Meulens",
+    "beschrijving": "Indringend waargebeurd verhaal over opgroeien binnen de jeugdzorg. Veerkracht, identiteit en de zoektocht naar een veilige toekomst staan centraal.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Mooie Mauti",
+    "auteur": "Lydia Rood",
+    "beschrijving": "Aangrijpend verhaal over verslaving, criminaliteit en persoonlijke keuzes. De hoofdpersoon probeert ondanks moeilijke omstandigheden zijn leven richting te geven.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De gelukvinder",
+    "auteur": "Edward van de Vendel",
+    "beschrijving": "Ontroerend verhaal over een vluchteling die een nieuw bestaan probeert op te bouwen. Hoop, vriendschap en menselijkheid spelen een belangrijke rol.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Latino King",
+    "auteur": "Bibi Dumon Tak",
+    "beschrijving": "Waargebeurd verhaal dat inzicht geeft in jeugdcriminaliteit, groepsdruk en de gevolgen van keuzes. Een indringend portret van een jonge dader.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Zusje",
+    "auteur": "Janneke Schotveld",
+    "beschrijving": "Verhaal over verlies, familiebanden en geloof. De personages zoeken naar manieren om verdriet te verwerken en opnieuw houvast te vinden.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Voor jou tien anderen",
+    "auteur": "Mirjam Oldenhave",
+    "beschrijving": "Jeugdroman over pleegzorg, verwaarlozing en de behoefte aan geborgenheid. Het verhaal laat zien hoe belangrijk vertrouwen kan zijn.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De roadtrip",
+    "auteur": "Khalid Boudou",
+    "beschrijving": "Tijdens een reis worden verschillende generaties geconfronteerd met hun verwachtingen, verschillen en dromen. Humor en herkenning gaan hand in hand.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Badjens",
+    "auteur": "Delphine Minoui",
+    "beschrijving": "Roman over moedige vrouwen die zich verzetten tegen onderdrukking. Vrijheid, solidariteit en persoonlijke offers vormen belangrijke thema’s.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Het blauw van de oceaan",
+    "auteur": "Zoulfa Katouh",
+    "beschrijving": "Actuele roman over identiteit, discriminatie en de zoektocht naar een veilige plek in de wereld. Liefde en familie spelen mee.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Impact",
+    "auteur": "Mirjam Mous",
+    "beschrijving": "Spannend verhaal waarin jongeren te maken krijgen met oorlog, geweld en moeilijke keuzes. Overleven en veerkracht staan centraal.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Het meisje dat er niet mocht zijn",
+    "auteur": "Wilma Geldof",
+    "beschrijving": "Historische roman over een jong meisje tijdens de Tweede Wereldoorlog. Geheimen, moed en overlevingskracht bepalen haar lot.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Soundtrack",
+    "auteur": "Jason Reynolds",
+    "beschrijving": "Coming-of-ageverhaal waarin muziek een belangrijke rol speelt. Vriendschap, talent en het vinden van een eigen stem staan centraal.",
+    "type": "boek",
+    "niveau": "2F-3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Kade 17",
+    "auteur": "Gerard van Gemert",
+    "beschrijving": "Jeugdthriller over drugscriminaliteit, verleiding en gevaar. Jongeren raken betrokken bij gebeurtenissen die steeds grotere gevolgen krijgen.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Het geheim. Vijf generaties, één verleden",
+    "auteur": "Brigitte van Aken",
+    "beschrijving": "Familieverhaal waarin meerdere generaties worden verbonden door een verborgen geschiedenis. Het verleden werkt door in het heden.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Klopjacht",
+    "auteur": "Patrick van der Valk",
+    "beschrijving": "Spannend verhaal over opsporing, onderzoek en achtervolging. Personages moeten onder grote druk belangrijke beslissingen nemen.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Hoe ik talent voor het leven kreeg",
+    "auteur": "Rodaan Al Galidi",
+    "beschrijving": "Roman over migratie, integratie en doorzettingsvermogen. Met humor en zelfspot beschrijft de auteur zijn weg naar een nieuw leven.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Het kan ook nooit normaal",
+    "auteur": "Lieke Hester",
+    "beschrijving": "Persoonlijke verhalen uit de politiepraktijk laten zien hoe complex, verrassend en menselijk het dagelijks werk van agenten is.",
+    "type": "boek",
+    "niveau": "2F-3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Held in eigen verhaal",
+    "auteur": "Iris Enthoven",
+    "beschrijving": "Bundel waargebeurde overlevingsverhalen van mensen die moeilijke omstandigheden hebben overwonnen. Inspiratie en veerkracht staan centraal.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De vrolijke advocaat",
+    "auteur": "Lex de Jager",
+    "beschrijving": "Toegankelijke inkijk in het werk van een advocaat. Juridische dilemma’s en praktijkvoorbeelden worden helder en vaak humoristisch beschreven.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Drop dead famous",
+    "auteur": "Jennifer Pearson",
+    "beschrijving": "Youngadultthriller waarin roem, muziek en misdaad samenkomen. Geheimen en onverwachte gebeurtenissen zorgen voor een hoog spanningsniveau.",
+    "type": "boek - thriller",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Waar ben je?",
+    "auteur": "Anna van Praag",
+    "beschrijving": "Een jeugdroman over vriendschap, familiebanden en een onverwacht mysterie. Tijdens haar zoektocht ontdekt de hoofdpersoon dat niet iedereen is wie hij lijkt te zijn.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Oxford Blood",
+    "auteur": "Rachael Davis",
+    "beschrijving": "Spannende thriller die zich afspeelt in een academische omgeving. Geheimen, rivaliteit en gevaar zorgen ervoor dat niets is wat het lijkt.",
+    "type": "boek - thriller",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Confrontaties",
+    "auteur": "Simone Atangana Bekono",
+    "beschrijving": "Indringende roman over identiteit, woede en zelfbeheersing. Een jonge vrouw worstelt met haar verleden, relaties en haar plek in de samenleving.",
+    "type": "boek - roman",
+    "niveau": "3F+",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Beth is dead",
+    "auteur": "Katie Bernet",
+    "beschrijving": "Thriller waarin een sterfgeval een reeks verborgen geheimen blootlegt. Vrienden en bekenden blijken meer te weten dan zij willen toegeven.",
+    "type": "boek - roman",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Gamechanger",
+    "auteur": "Neal Shusterman",
+    "beschrijving": "Een jongen ontdekt hoe kleine veranderingen grote gevolgen hebben voor zijn leven. Het verhaal onderzoekt vooroordelen, privileges en maatschappelijke ongelijkheid.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "The hate u give",
+    "auteur": "Angie Thomas",
+    "beschrijving": "Aangrijpende youngadultroman over racisme, politiegeweld en maatschappelijke ongelijkheid. Een tienermeisje wordt geconfronteerd met de gevolgen van een schokkende gebeurtenis.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De erfenis 1",
+    "auteur": "Jennifer Lynn Barnes",
+    "beschrijving": "Een onverwachte nalatenschap brengt een jong meisje terecht in een wereld vol puzzels, familiegeheimen en gevaarlijke intriges.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De verloren erfgenaam 2",
+    "auteur": "Jennifer Lynn Barnes",
+    "beschrijving": "Vervolg waarin nieuwe aanwijzingen leiden naar verborgen familiegeschiedenissen. Vertrouwen, verraad en macht spelen een steeds grotere rol.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De laatste zet",
+    "auteur": "Jennifer Lynn Barnes",
+    "beschrijving": "Het slot van een spannende serie waarin geheimen worden onthuld en ingewikkelde puzzels eindelijk samenkomen.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Feilloos",
+    "auteur": "Elsie Silver",
+    "beschrijving": "Romantische roman over aantrekkingskracht, vertrouwen en persoonlijke groei. Twee mensen ontdekken dat liefde vaak ingewikkelder is dan verwacht.",
+    "type": "boek - roman",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Deze zomer wordt echt anders",
+    "auteur": "Carley Fortune",
+    "beschrijving": "Zomerse roman waarin liefde, herinneringen en nieuwe keuzes samenkomen. Een vakantie verandert het leven van de hoofdpersoon voorgoed.",
+    "type": "boek - roman",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Heated Rivalry",
+    "auteur": "Rachel Reid",
+    "beschrijving": "Romantisch verhaal over rivaliteit, ambitie en verboden gevoelens. Twee topsporters ontdekken dat competitie en liefde moeilijk te scheiden zijn.",
+    "type": "boek - roman",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "One of us is lying",
+    "auteur": "Karin McManus",
+    "beschrijving": "Populaire thriller waarin vijf leerlingen een straf uitzitten, maar slechts vier het lokaal verlaten. Iedereen heeft iets te verbergen.",
+    "type": "boek - thriller",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Shoot-out",
+    "auteur": "Margje Woodrow",
+    "beschrijving": "Jeugdthriller vol spanning en onverwachte gebeurtenissen. Jongeren raken verstrikt in een situatie die steeds gevaarlijker wordt.",
+    "type": "boek - thriller",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Payback",
+    "auteur": "Margje Woodrow",
+    "beschrijving": "Vlot geschreven thriller over wraak, keuzes en consequenties. Een ogenschijnlijk eenvoudige situatie loopt volledig uit de hand.",
+    "type": "boek - thriller",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Kater",
+    "auteur": "Margje Woodrow",
+    "beschrijving": "Spannende youngadultthriller waarin een feest onverwachte gevolgen heeft. Geheimen en schuldgevoelens zorgen voor groeiende spanning.",
+    "type": "boek - thriller",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De open era",
+    "auteur": "Edward Schmit",
+    "beschrijving": "Roman over sport, ambitie en identiteit. De hoofdpersoon probeert persoonlijke doelen en relaties in balans te brengen.",
+    "type": "boek - roman",
+    "niveau": "2F-3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Jimi Fender Johnson",
+    "auteur": "Buddy Tegenbosch",
+    "beschrijving": "Ontroerend verhaal over muziek, identiteit en jezelf durven zijn. Vriendschap en acceptatie spelen een belangrijke rol.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Bewijs het maar",
+    "auteur": "Lynn Painter",
+    "beschrijving": "Romantisch verhaal vol misverstanden, aantrekkingskracht en persoonlijke ontwikkeling. De hoofdpersonen leren elkaar én zichzelf beter kennen.",
+    "type": "boek - roman",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Je hebt een nieuwe volger",
+    "auteur": "Chinouk Thijssen",
+    "beschrijving": "Actuele thriller over sociale media, online gedrag en stalking. Een onschuldige melding groeit uit tot een bedreigende situatie.",
+    "type": "boek - thriller",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Jonas",
+    "auteur": "Jacobine de Brauw",
+    "beschrijving": "Toegankelijk verhaal over voetbal, ambitie en doorzettingsvermogen. De hoofdpersoon leert omgaan met tegenslagen en verwachtingen.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Liften naar de hemel",
+    "auteur": "Lex Paleaux",
+    "beschrijving": "Roman over geloof, identiteit en de zoektocht naar betekenis. De personages worden geconfronteerd met belangrijke levensvragen.",
+    "type": "boek",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Nog 27 dagen leven",
+    "auteur": "Maren Stoffels",
+    "beschrijving": "Aangrijpend verhaal over vriendschap, ziekte en de waarde van tijd. De personages proberen het meeste uit hun leven te halen.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Heartstopper 1",
+    "auteur": "Alice Oseman",
+    "beschrijving": "Graphic novel over vriendschap die uitgroeit tot verliefdheid. Een warm verhaal over jezelf durven zijn en acceptatie.",
+    "type": "boek - roman",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Heartstopper 2",
+    "auteur": "Alice Oseman",
+    "beschrijving": "Vervolg waarin relaties verder groeien en nieuwe uitdagingen ontstaan. Vertrouwen, identiteit en verbondenheid staan centraal.",
+    "type": "boek - roman",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Heartstopper 3",
+    "auteur": "Alice Oseman",
+    "beschrijving": "De personages krijgen te maken met persoonlijke groei, vriendschap en liefde. Een positief verhaal over steun en acceptatie.",
+    "type": "boek - roman",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Niet mijn naam",
+    "auteur": "Megan Lally",
+    "beschrijving": "Spannende thriller waarin een meisje probeert te achterhalen wat er met haar is gebeurd. Geheimen en onverwachte onthullingen volgen elkaar op.",
+    "type": "boek - thriller",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Mijn naam is Edino",
+    "auteur": "Edino van Dorsten",
+    "beschrijving": "Persoonlijk verhaal over opgroeien in een uitzonderlijke gezinssituatie. Veerkracht en de zoektocht naar een eigen identiteit staan centraal.",
+    "type": "boek",
+    "niveau": "2F-3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Moordnacht",
+    "auteur": "Cis Meijer",
+    "beschrijving": "Jeugdthriller waarin een spannende nacht uitloopt op een gevaarlijk mysterie. De waarheid blijkt dichterbij dan gedacht.",
+    "type": "boek - thriller",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "No escape",
+    "auteur": "Cis Meijer",
+    "beschrijving": "Thriller waarin personages vast komen te zitten in een benauwende situatie. Angst, vertrouwen en overleven spelen een grote rol.",
+    "type": "boek - thriller",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Game on",
+    "auteur": "Cis Meijer",
+    "beschrijving": "Jeugdthriller waarin spanning, geheimen en onverwachte gebeurtenissen elkaar snel opvolgen. De hoofdpersonen moeten samenwerken om een gevaarlijke situatie het hoofd te bieden.",
+    "type": "boek - thriller",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Lief meisje kwaad bloed",
+    "auteur": "Holly Jackson",
+    "beschrijving": "Vervolg op een populaire thrillerreeks waarin een jonge onderzoeker opnieuw verstrikt raakt in een complexe zaak vol geheimen en risico’s.",
+    "type": "boek - thriller",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Zo lief als de dood",
+    "auteur": "Holly Jackson",
+    "beschrijving": "Spannende youngadultthriller waarin niets is wat het lijkt. Verborgen motieven en onverwachte onthullingen zorgen voor voortdurende spanning.",
+    "type": "boek - thriller",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Zweer het me",
+    "auteur": "Meagan Brandy",
+    "beschrijving": "Romantische roman over liefde, vertrouwen en loyaliteit. De hoofdpersonen worden geconfronteerd met moeilijke keuzes die hun toekomst bepalen.",
+    "type": "boek - roman",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Sterren verpakt in huid",
+    "auteur": "Anna van Praag",
+    "beschrijving": "Indringende roman over identiteit, familie en persoonlijke groei. De personages zoeken naar verbinding en betekenis in een complexe wereld.",
+    "type": "boek - roman",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Missie Chinook",
+    "auteur": "Maarten Vissers",
+    "beschrijving": "Non-fictieverhaal over de luchtmacht en internationale missies. Het boek biedt inzicht in teamwork, verantwoordelijkheid en dienstbaarheid.",
+    "type": "boek",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Alle regels overboord",
+    "auteur": "Vicki James",
+    "beschrijving": "Romantisch verhaal waarin liefde en persoonlijke vrijheid centraal staan. De hoofdpersonen ontdekken dat niet alles volgens plan verloopt.",
+    "type": "boek - roman",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Verlangen naar onschuld",
+    "auteur": "Lucinda Berry",
+    "beschrijving": "Psychologische thriller over familie, trauma en verborgen waarheden. Het verhaal onderzoekt de gevolgen van ingrijpende gebeurtenissen.",
+    "type": "boek - thriller",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Slaap zacht",
+    "auteur": "E.J. Tillema",
+    "beschrijving": "Thriller waarin spanning langzaam wordt opgebouwd en een reeks gebeurtenissen leidt tot een onverwachte ontknoping.",
+    "type": "boek - thriller",
+    "niveau": "2F-3F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Gegijzeld",
+    "auteur": "Chinouk Thijssen",
+    "beschrijving": "Actuele jeugdthriller waarin jongeren te maken krijgen met een gevaarlijke situatie. Moed, samenwerking en doorzettingsvermogen zijn essentieel.",
+    "type": "boek - thriller",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "24 uur",
+    "auteur": "Marcel van Driel",
+    "beschrijving": "Vlot geschreven thriller waarin de personages onder grote tijdsdruk belangrijke keuzes moeten maken. Iedere beslissing heeft gevolgen.",
+    "type": "boek - thriller",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Full measures",
+    "auteur": "Rebecca Yarros",
+    "beschrijving": "Romantische roman over liefde, verlies en herstel. De hoofdpersonen proberen ondanks tegenslagen opnieuw richting aan hun leven te geven.",
+    "type": "boek - roman",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De deal",
+    "auteur": "Elle Kennedy",
+    "beschrijving": "Populaire newadultroman waarin een onverwachte afspraak leidt tot groeiende gevoelens. Humor, romantiek en persoonlijke ontwikkeling staan centraal.",
+    "type": "boek - roman",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "De fout",
+    "auteur": "Elle Kennedy",
+    "beschrijving": "Vervolgroman over relaties, vertrouwen en de gevolgen van gemaakte keuzes. De personages worden geconfronteerd met hun kwetsbaarheden.",
+    "type": "boek - roman",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "lang"
+  },
+  {
+    "titel": "Beschermt deze AI-wet binnenkort jouw belangrijkste rechten, of is dat ijdele hoop?",
+    "auteur": "Noah Blom",
+    "beschrijving": "AI, wetgeving, grondrechten",
+    "type": "online artikel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.quest.nl/tech/technologie/a71599373/beschermt-deze-ai-wet-binnenkort-jouw-belangrijkste-rechten-of-is-dat-ijdele-hoop/"
+  },
+  {
+    "titel": "Vanaf 2 augustus wordt duidelijker of het AI is of echt",
+    "auteur": "Autoriteit Persoonsgegevens (redactie)",
+    "beschrijving": "AI, privacy, deepfakes",
+    "type": "online artikel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/vanaf-2-augustus-wordt-duidelijker-of-het-ai-is-of-echt"
+  },
+  {
+    "titel": "Transparantie-eisen voor AI: wat betekent dit voor u?",
+    "auteur": "Autoriteit Persoonsgegevens",
+    "beschrijving": "AI-verordening, rechten van burgers",
+    "type": "online artikel",
+    "niveau": "3F+",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.autoriteitpersoonsgegevens.nl/themas/algoritmes-ai/ai-verordening/transparantie-eisen-voor-ai-wat-betekent-dit-voor-u"
+  },
+  {
+    "titel": "AI-verordening",
+    "auteur": "Autoriteit Persoonsgegevens",
+    "beschrijving": "Europese AI-wetgeving",
+    "type": "online artikel",
+    "niveau": "3F+",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.autoriteitpersoonsgegevens.nl/themas/algoritmes-ai/ai-verordening"
+  },
+  {
+    "titel": "AP: AI-Impactbarometer kleurt rood, actie is noodzakelijk",
+    "auteur": "Autoriteit Persoonsgegevens",
+    "beschrijving": "AI, toezicht, discriminatie, recht",
+    "type": "online artikel",
+    "niveau": "3F+",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-ai-impactbarometer-kleurt-rood-actie-is-noodzakelijk"
+  },
+  {
+    "titel": "Wat is een rechtsstaat?",
+    "auteur": "ProDemos",
+    "beschrijving": "Rechtsstaat, grondrechten, democratie",
+    "type": "online artikel",
+    "niveau": "2F-3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://prodemos.nl/kennis/informatie-over-politiek/wat-is-een-rechtsstaat/"
+  },
+  {
+    "titel": "Zorgen om jonge cybercriminelen met wapens: 'Dringend bredere aanpak nodig'",
+    "auteur": "Remco Andringa (NOS)",
+    "beschrijving": "Criminaliteit, cybercrime, jeugdcriminaliteit",
+    "type": "online artikel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://nos.nl/artikel/2524020-zorgen-om-jonge-cybercriminelen-met-wapens-dringend-bredere-aanpak-nodig"
+  },
+  {
+    "titel": "Europol lanceert taskforce tegen online werving van jongeren door criminelen",
+    "auteur": "NOS/ANP",
+    "beschrijving": "Criminaliteit, online ronselen",
+    "type": "online artikel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://nos.nl/artikel/2565424-europol-lanceert-taskforce-tegen-online-werving-van-jongeren-door-criminelen"
+  },
+  {
+    "titel": "Dit zijn de jongeren achter online oplichting: 'Het is een soort hype'",
+    "auteur": "Nina Jansen, David van Hulzen & Joost Schellevis",
+    "beschrijving": "Fraude, cybercrime, strafrecht",
+    "type": "online artikel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://nos.nl/artikel/2456409-dit-zijn-de-jongeren-achter-online-oplichting-het-is-een-soort-hype"
+  },
+  {
+    "titel": "Gaat AI een rol spelen in de rechtspraak?",
+    "auteur": "KIJK-redactie",
+    "beschrijving": "Rechtspraak, AI, juridische innovatie",
+    "type": "online artikel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.kijkmagazine.nl/artikel/robotrechtspraak/"
+  },
+  {
+    "titel": "UWV: aantal banen groeit nauwelijks meer tot 2027",
+    "auteur": "Laurens van Putten (NOS)",
+    "beschrijving": "Werkgelegenheid, arbeidsmarkt",
+    "type": "online artikel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://nos.nl/artikel/2569742-uwv-aantal-banen-groeit-nauwelijks-meer-tot-2027"
+  },
+  {
+    "titel": "Werkenden én gepensioneerden houden Nederlandse economie op de been",
+    "auteur": "NOS / ING Research",
+    "beschrijving": "Economie",
+    "type": "online artikel",
+    "niveau": "3F+",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://nos.nl/artikel/2593169-werkenden-en-gepensioneerden-houden-nederlandse-economie-op-de-been-verwacht-ing"
+  },
+  {
+    "titel": "CPB: het gaat goed met de Nederlandse economie, maar de staatsschuld gaat oplopen",
+    "auteur": "NOS",
+    "beschrijving": "Economie, overheid",
+    "type": "online artikel",
+    "niveau": "3F+",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://nos.nl/artikel/2574465-cpb-het-gaat-goed-met-de-nederlandse-economie-maar-de-staatsschuld-gaat-oplopen"
+  },
+  {
+    "titel": "Gebruik AI in het onderwijs",
+    "auteur": "Ministerie van OCW",
+    "beschrijving": "AI, onderwijs",
+    "type": "online artikel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.rijksoverheid.nl/documenten/2025/09/19/gebruik-ai-in-het-onderwijs"
+  },
+  {
+    "titel": "Nieuwe stap bij vernieuwing van curriculum",
+    "auteur": "Rijksoverheid",
+    "beschrijving": "Onderwijs, burgerschap, AI",
+    "type": "online artikel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/09/01/nieuwe-stap-bij-vernieuwing-van-curriculum"
+  },
+  {
+    "titel": "Europese verboden op ongewenste AI-toepassingen ingegaan",
+    "auteur": "Rijksoverheid",
+    "beschrijving": "AI, samenleving",
+    "type": "online artikel",
+    "niveau": "3F+",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/02/03/europese-verboden-op-ongewenste-ai-toepassingen-ingegaan"
+  },
+  {
+    "titel": "De wondere wereld van nachtvlinders",
+    "auteur": "De Vlinderstichting / Nature Today",
+    "beschrijving": "Natuur",
+    "type": "online artikel",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.naturetoday.com/intl/nl/nature-reports"
+  },
+  {
+    "titel": "Boeren geven de zwarte stern vleugels in de Utrechtse Venen",
+    "auteur": "BoerenNatuur / Nature Today",
+    "beschrijving": "Natuur, biodiversiteit",
+    "type": "online artikel",
+    "niveau": "2F-3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.naturetoday.com/intl/nl/nature-reports"
+  },
+  {
+    "titel": "Tekorten zorgpersoneel nemen sneller toe, 'hoogste prioriteit' minister Agema",
+    "auteur": "NOS",
+    "beschrijving": "Zorg, arbeidsmarkt",
+    "type": "online artikel",
+    "niveau": "onbekend",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://nos.nl/artikel/2548636-tekorten-zorgpersoneel-nemen-sneller-toe-hoogste-prioriteit-minister-agema"
+  },
+  {
+    "titel": "Nieuwe generatie fysiotherapeuten valt uit na enkele jaren",
+    "auteur": "Sander Zurhake (NOS)",
+    "beschrijving": "Fysiotherapie, zorg",
+    "type": "online artikel",
+    "niveau": "onbekend",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://nos.nl/artikel/2476626-nieuwe-generatie-fysiotherapeuten-valt-uit-na-enkele-jaren"
+  },
+  {
+    "titel": "Jij bent de liefste",
+    "auteur": "Hans en Monique Hagen",
+    "beschrijving": "Familie, vriendschap, gevoelens",
+    "type": "dichtbundel",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Kom maar op, ik ben top",
+    "auteur": "Edward van de Vendel",
+    "beschrijving": "Zelfvertrouwen, opgroeien, school",
+    "type": "dichtbundel",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Droom in blauwe regenjas",
+    "auteur": "Ted van Lieshout",
+    "beschrijving": "Herinneringen, gevoelens, identiteit",
+    "type": "dichtbundel",
+    "niveau": "2F-3F",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Stel dat ik",
+    "auteur": "Hans Lodeizen",
+    "beschrijving": "Identiteit, dromen, verlangen",
+    "type": "dichtbundel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Neem de tijd",
+    "auteur": "Joke van Leeuwen",
+    "beschrijving": "Dagelijks leven, mensen, verwondering",
+    "type": "dichtbundel",
+    "niveau": "2F-3F",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Habitus",
+    "auteur": "Radna Fabias",
+    "beschrijving": "Identiteit, migratie, kansenongelijkheid",
+    "type": "dichtbundel",
+    "niveau": "3F+",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Fantoommerrie",
+    "auteur": "Marieke Lucas Rijneveld",
+    "beschrijving": "Opgroeien, familie, mentale gezondheid",
+    "type": "dichtbundel",
+    "niveau": "3F+",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Doe het toch maar",
+    "auteur": "Ingmar Heytze",
+    "beschrijving": "Liefde, werk, dagelijkse leven",
+    "type": "dichtbundel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Neem en lees",
+    "auteur": "Ester Naomi Perquin",
+    "beschrijving": "Recht, menselijk gedrag, samenleving",
+    "type": "dichtbundel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Mensen zonder uitstraling",
+    "auteur": "Daniël Dee",
+    "beschrijving": "Werk, stad, maatschappij",
+    "type": "dichtbundel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Veldwerk",
+    "auteur": "Ellen Deckwitz",
+    "beschrijving": "Cultuur, identiteit, familie",
+    "type": "dichtbundel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Kameleon",
+    "auteur": "Babs Gons",
+    "beschrijving": "Diversiteit, burgerschap, identiteit",
+    "type": "dichtbundel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "De zee is een hond",
+    "auteur": "Ruth Lasters",
+    "beschrijving": "Onderwijs, jongeren, kansen",
+    "type": "dichtbundel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "We zijn evenwijdig",
+    "auteur": "Maud Vanhauwaert",
+    "beschrijving": "Communicatie, taal, ontmoeting",
+    "type": "dichtbundel",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Ademgebed",
+    "auteur": "Mustafa Stitou",
+    "beschrijving": "Identiteit, cultuur, religie, samenleving",
+    "type": "dichtbundel",
+    "niveau": "3F+",
+    "themas": [],
+    "lengte": "kort"
+  },
+  {
+    "titel": "Wat betekent de AVG voor jou?",
+    "auteur": "Autoriteit Persoonsgegevens",
+    "beschrijving": "Privacy, persoonsgegevens, recht",
+    "type": "blogpost",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.autoriteitpersoonsgegevens.nl"
+  },
+  {
+    "titel": "Vanaf 2 augustus wordt duidelijker of het AI is of echt",
+    "auteur": "Autoriteit Persoonsgegevens",
+    "beschrijving": "AI, deepfakes, consumentenrecht",
+    "type": "blogpost",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/vanaf-2-augustus-wordt-duidelijker-of-het-ai-is-of-echt"
+  },
+  {
+    "titel": "Wat is een rechtsstaat?",
+    "auteur": "ProDemos",
+    "beschrijving": "Rechtsstaat, democratie, burgerschap",
+    "type": "blogpost",
+    "niveau": "2F-3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://prodemos.nl/kennis/informatie-over-politiek/wat-is-een-rechtsstaat/"
+  },
+  {
+    "titel": "Transparantie-eisen voor AI: wat betekent dit voor u?",
+    "auteur": "Autoriteit Persoonsgegevens",
+    "beschrijving": "AI-wetgeving, rechten van burgers",
+    "type": "blogpost",
+    "niveau": "3F+",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.autoriteitpersoonsgegevens.nl/themas/algoritmes-ai/ai-verordening/transparantie-eisen-voor-ai-wat-betekent-dit-voor-u"
+  },
+  {
+    "titel": "Gaat AI een rol spelen in de rechtspraak?",
+    "auteur": "KIJK Magazine",
+    "beschrijving": "Rechtspraak, technologie, AI",
+    "type": "blogpost",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.kijkmagazine.nl/artikel/robotrechtspraak/"
+  },
+  {
+    "titel": "Werk vinden in Nederland",
+    "auteur": "Het Begint met Taal",
+    "beschrijving": "Werk, solliciteren, taal leren",
+    "type": "blogpost",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.hetbegintmettaal.nl"
+  },
+  {
+    "titel": "Hoe werkt DigiD?",
+    "auteur": "Steffie",
+    "beschrijving": "Overheid, administratie, digitalisering",
+    "type": "blogpost",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.steffie.nl"
+  },
+  {
+    "titel": "Geldzaken regelen in Nederland",
+    "auteur": "Steffie",
+    "beschrijving": "Financiën, administratie",
+    "type": "blogpost",
+    "niveau": "2F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.steffie.nl"
+  },
+  {
+    "titel": "Wat is een rechtsstaat?",
+    "auteur": "ProDemos",
+    "beschrijving": "Burgerschap, Nederland",
+    "type": "blogpost",
+    "niveau": "2F-3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://prodemos.nl/kennis/informatie-over-politiek/wat-is-een-rechtsstaat/"
+  },
+  {
+    "titel": "Nieuwe stap bij vernieuwing van curriculum",
+    "auteur": "Rijksoverheid",
+    "beschrijving": "Onderwijs, burgerschap, AI",
+    "type": "blogpost",
+    "niveau": "3F",
+    "themas": [],
+    "lengte": "kort",
+    "url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/09/01/nieuwe-stap-bij-vernieuwing-van-curriculum"
+  }
+]

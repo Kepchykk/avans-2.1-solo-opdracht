@@ -1,0 +1,615 @@
+/* Vrij lezen op maat
+   Ontwerpkeuzes:
+   - Lettertype: Atkinson Hyperlegible (gemaakt voor goede leesbaarheid), lokaal geladen (geen externe diensten, AVG).
+   - Kleur: donkerblauwe inkt op koel papier, met een gele markeerstift als enige accent (focus, actieve pagina).
+   - Elke titel heeft een gekleurde "boekrug" links. De kleur laat het niveau zien; de tekst zegt het ook. */
+
+:root {
+  --inkt: #14213d;
+  --inkt-zacht: #46546b;
+  --papier: #f4f6fa;
+  --vlak: #ffffff;
+  --lijn: #c5cddb;
+  --markeer: #ffd23f;
+  --fout: #a4262c;
+  --succes: #1b6e3c;
+  --rug-2f: #2a9d8f;
+  --rug-3f: #3d5a98;
+  --rug-3fplus: #8e3b6e;
+  --rug-onbekend: #8a94a6;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Atkinson Hyperlegible', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--inkt);
+  background: var(--papier);
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.75rem;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-top: 0.5rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-top: 2.25rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+p {
+  margin: 0 0 1rem;
+  max-width: 65ch;
+}
+
+a {
+  color: var(--inkt);
+  text-decoration-thickness: 0.12em;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  background: var(--markeer);
+}
+
+/* Duidelijke focus voor toetsenbordgebruikers (WCAG) */
+:focus-visible {
+  outline: 3px solid var(--inkt);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--markeer);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -4rem;
+  z-index: 10;
+  padding: 0.6rem 1rem;
+  background: var(--markeer);
+  color: var(--inkt);
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+/* Kop en menu */
+.kop {
+  background: var(--inkt);
+  color: #fff;
+}
+
+.kop a {
+  color: #fff;
+}
+
+.kop a:hover {
+  background: transparent;
+  color: var(--markeer);
+}
+
+.kop :focus-visible {
+  outline-color: var(--markeer);
+  box-shadow: none;
+}
+
+.kop-binnen {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+}
+
+.merk {
+  font-weight: 700;
+  font-size: 1.3rem;
+  text-decoration: none;
+}
+
+.kop nav {
+  flex: 1 1 24rem;
+}
+
+.kop nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kop nav a {
+  display: inline-block;
+  padding: 0.4rem 0.75rem;
+  min-height: 2.75rem;
+  line-height: 1.9;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.kop nav a:hover {
+  text-decoration: underline;
+}
+
+.kop nav a.active {
+  background: var(--markeer);
+  color: var(--inkt);
+  font-weight: 700;
+}
+
+.gebruiker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  font-size: 1rem;
+}
+
+/* Pagina */
+.pagina {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 4rem;
+}
+
+main:focus {
+  outline: none;
+}
+
+/* Knoppen */
+.knop {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.1rem;
+  font: inherit;
+  font-weight: 700;
+  color: #fff;
+  background: var(--inkt);
+  border: 2px solid var(--inkt);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.knop:hover:not(:disabled) {
+  background: #24365f;
+}
+
+.knop:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.knop--rand {
+  color: var(--inkt);
+  background: transparent;
+}
+
+.knop--rand:hover:not(:disabled) {
+  background: var(--markeer);
+}
+
+.knop--licht {
+  color: #fff;
+  background: transparent;
+  border-color: #fff;
+}
+
+.knop--licht:hover:not(:disabled) {
+  background: transparent;
+  color: var(--markeer);
+  border-color: var(--markeer);
+}
+
+.knoppen {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+/* Formulieren */
+.formulier {
+  max-width: 34rem;
+  margin-bottom: 1.5rem;
+}
+
+.veld {
+  margin: 0 0 1.25rem;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+label,
+legend {
+  display: block;
+  padding: 0;
+  margin-bottom: 0.25rem;
+  font-weight: 700;
+}
+
+.hulp {
+  margin: 0 0 0.35rem;
+  color: var(--inkt-zacht);
+  font-size: 1rem;
+}
+
+input[type='text'],
+input[type='email'],
+input[type='password'],
+select {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+  color: var(--inkt);
+  background: var(--vlak);
+  border: 2px solid var(--inkt-zacht);
+  border-radius: 4px;
+}
+
+[aria-invalid='true'] {
+  border-color: var(--fout);
+  border-width: 3px;
+}
+
+.veld-fout {
+  margin: 0.35rem 0 0;
+  color: var(--fout);
+  font-weight: 700;
+}
+
+label.keuze {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  font-weight: 400;
+}
+
+input[type='radio'],
+input[type='checkbox'] {
+  width: 1.4rem;
+  height: 1.4rem;
+  margin: 0;
+  accent-color: var(--inkt);
+}
+
+/* Meldingen: rand + tekstlabel, niet alleen kleur */
+.melding {
+  max-width: 65ch;
+  margin: 0 0 1.25rem;
+  padding: 0.75rem 1rem;
+  background: var(--vlak);
+  border: 2px solid var(--inkt-zacht);
+  border-left-width: 8px;
+  border-radius: 4px;
+}
+
+.melding--fout {
+  border-color: var(--fout);
+}
+
+.melding--succes {
+  border-color: var(--succes);
+}
+
+/* Startpagina */
+.acties {
+  max-width: 40rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.acties li {
+  padding: 0.9rem 0;
+  border-top: 2px solid var(--lijn);
+}
+
+.acties li:last-child {
+  border-bottom: 2px solid var(--lijn);
+}
+
+.acties a {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.acties p {
+  margin: 0.25rem 0 0;
+  color: var(--inkt-zacht);
+}
+
+/* Titels */
+.kaartlijst {
+  display: grid;
+  gap: 1rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.kaart {
+  --rug: var(--rug-onbekend);
+  position: relative;
+  height: 100%;
+  padding: 1rem 1.25rem 1rem 1.75rem;
+  background: var(--vlak);
+  border: 1px solid var(--lijn);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.kaart-skelet {
+  position: relative;
+  display: grid;
+  gap: 0.65rem;
+  min-height: 11rem;
+  padding: 1.25rem 1.25rem 1.25rem 1.75rem;
+  overflow: hidden;
+  background: var(--vlak);
+  border: 1px solid var(--lijn);
+  border-radius: 4px;
+}
+
+.kaart-skelet::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0.65rem;
+  background: var(--rug-onbekend);
+}
+
+.skelet-regel {
+  display: block;
+  height: 0.85rem;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #e7eaf0 25%, #f4f6fa 50%, #e7eaf0 75%);
+  background-size: 200% 100%;
+  animation: skelet-beweeg 1.4s ease-in-out infinite;
+}
+
+.skelet-regel--titel {
+  width: min(55%, 19rem);
+  height: 1.25rem;
+}
+
+.skelet-regel--auteur {
+  width: min(32%, 11rem);
+}
+
+.skelet-regel--label {
+  width: 6rem;
+  height: 1.5rem;
+  border-radius: 999px;
+}
+
+.skelet-regel--beschrijving {
+  width: 92%;
+  margin-top: 0.35rem;
+}
+
+.skelet-regel--kort {
+  width: 62%;
+}
+
+@keyframes skelet-beweeg {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skelet-regel {
+    animation: none;
+  }
+}
+
+.kaart::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0.65rem;
+  background: var(--rug);
+}
+
+.niveau-2f {
+  --rug: var(--rug-2f);
+}
+
+.niveau-3f {
+  --rug: var(--rug-3f);
+}
+
+.niveau-3fplus {
+  --rug: var(--rug-3fplus);
+}
+
+.niveau-2f3f {
+  --rug: linear-gradient(var(--rug-2f), var(--rug-3f));
+}
+
+.kaart h3 {
+  margin-bottom: 0.15rem;
+}
+
+.auteur {
+  margin: 0 0 0.5rem;
+  color: var(--inkt-zacht);
+}
+
+.labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 0.75rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
+}
+
+.labels li {
+  padding: 0.1rem 0.6rem;
+  border: 1px solid var(--inkt-zacht);
+  border-radius: 999px;
+}
+
+.motivatie {
+  padding: 0.5rem 0.75rem;
+  background: #fff6cf;
+  border-left: 4px solid var(--markeer);
+}
+
+.themas {
+  color: var(--inkt-zacht);
+  font-size: 1rem;
+}
+
+.kaart-acties {
+  margin-top: 0.75rem;
+}
+
+.kaart-acties p {
+  margin-bottom: 0.5rem;
+}
+
+.op-lijst {
+  margin: 0;
+  font-weight: 700;
+  color: var(--succes);
+}
+
+.status {
+  font-weight: 700;
+}
+
+.status--gelezen {
+  color: var(--succes);
+}
+
+/* Filters en paginering */
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 0 1rem;
+  align-items: end;
+  margin-bottom: 0.5rem;
+  padding: 1rem 1rem 0;
+  background: var(--vlak);
+  border: 1px solid var(--lijn);
+  border-radius: 4px;
+}
+
+.veld--knop {
+  display: flex;
+}
+
+.telling {
+  margin-top: 1rem;
+  font-weight: 700;
+}
+
+.paginering {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.paginering p {
+  margin: 0;
+}
+
+/* Lijsten voor docenten */
+.lijst {
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+  max-width: 44rem;
+}
+
+.lijst li {
+  padding: 0.9rem 0;
+  border-top: 2px solid var(--lijn);
+}
+
+.lijst h3 {
+  margin-bottom: 0.25rem;
+}
+
+/* Bevestigingsvenster */
+dialog {
+  width: min(32rem, calc(100vw - 2rem));
+  padding: 1.5rem;
+  color: var(--inkt);
+  background: var(--vlak);
+  border: 3px solid var(--inkt);
+  border-radius: 6px;
+}
+
+dialog::backdrop {
+  background: rgb(20 33 61 / 0.65);
+}
+
+dialog h2 {
+  margin-top: 0;
+}
+
+/* Twee kolommen op brede schermen. Op de telefoon staat alles onder elkaar, er valt niets weg. */
+@media (min-width: 60rem) {
+  .kaartlijst {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}

@@ -1,0 +1,29 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: leesprofiel-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: leesprofiel
+      POSTGRES_PASSWORD: leesprofiel
+      POSTGRES_DB: leesprofiel
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  mongo:
+    image: mongo:7
+    container_name: leesprofiel-mongo
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: leesprofiel
+      MONGO_INITDB_ROOT_PASSWORD: leesprofiel
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  postgres_data:
+  mongo_data:

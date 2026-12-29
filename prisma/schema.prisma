@@ -1,0 +1,69 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id         Int      @id @default(autoincrement())
+  naam       String
+  email      String   @unique
+  wachtwoord String
+  rol        Rol
+  createdAt  DateTime @default(now())
+  leesprofiel Leesprofiel?
+  leeslijstItems   LeeslijstItem[] @relation("StudentLeeslijst")
+  toegevoegdeItems LeeslijstItem[] @relation("ToegevoegdDoor")
+  koppelingAlsStudent Koppeling? @relation("KoppelingStudent")
+  koppelingenAlsDocent Koppeling[] @relation("KoppelingDocent")
+}
+
+enum Rol {
+  student
+  docent
+}
+
+enum LeesStatus {
+  gelezen
+  niet_gelezen
+}
+
+model LeeslijstItem {
+  id               Int        @id @default(autoincrement())
+  studentId        Int
+  student          User       @relation("StudentLeeslijst", fields: [studentId], references: [id], onDelete: Cascade)
+  titelId          String     
+  status           LeesStatus @default(niet_gelezen)
+  toegevoegdDoorId Int
+  toegevoegdDoor   User       @relation("ToegevoegdDoor", fields: [toegevoegdDoorId], references: [id])
+  createdAt        DateTime   @default(now())
+
+  @@unique([studentId, titelId])
+  @@index([studentId])
+}
+
+model Leesprofiel {
+  id         Int      @id @default(autoincrement())
+  studentId  Int      @unique
+  student    User     @relation(fields: [studentId], references: [id])
+  taalniveau String
+  genre      String
+  onderwerp  String
+  lengte     String
+  leesdoel   String
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+}
+
+model Koppeling {
+  id        Int  @id @default(autoincrement())
+  studentId Int  @unique
+  student   User @relation("KoppelingStudent", fields: [studentId], references: [id])
+  docentId  Int
+  docent    User @relation("KoppelingDocent", fields: [docentId], references: [id])
+
+  @@index([docentId])
+}
